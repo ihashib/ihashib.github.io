@@ -32,7 +32,7 @@
     rockEdge: "#8f6a58",
     text: "#f3ece8",
     dim: "#d1b8ad",
-    signal: "#f0663d",
+    signal: "#38bdf8",
     ok: "#4ade80",
     radio: "91, 140, 255",
   };
@@ -287,7 +287,7 @@
       if (sm.got) continue;
       ctx.beginPath();
       ctx.arc(sm.x, sm.y, 30 + pulse * 10, 0, Math.PI * 2);
-      ctx.strokeStyle = `rgba(240, 102, 61, ${0.5 - pulse * 0.3})`;
+      ctx.strokeStyle = `rgba(56, 189, 248, ${0.5 - pulse * 0.3})`;
       ctx.lineWidth = 3;
       ctx.stroke();
       ctx.save();

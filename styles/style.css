@@ -6,9 +6,10 @@
   --ink: #14213d;
   --steel: #56657c;
   --line: #d3d9e2;
-  --signal: #e4572e;
-  --signal-ink: #b93d18;
-  --signal-soft: rgba(228, 87, 46, 0.12);
+  --signal: #0ea5e9;
+  --signal-ink: #0369a1;
+  --signal-soft: rgba(14, 165, 233, 0.12);
+  --on-signal: #0b1324;
   --night: #0e1a33;
   --night-ink: #e9edf3;
   --night-steel: #9aa8be;
@@ -38,7 +39,7 @@
     0 12px 32px rgba(20, 33, 61, 0.08);
   --glass-shadow-hover: 0 1px 0 rgba(255, 255, 255, 0.9) inset, 0 0 0 1px rgba(20, 33, 61, 0.08),
     0 20px 44px rgba(20, 33, 61, 0.14);
-  --glow-a: rgba(228, 87, 46, 0.12);
+  --glow-a: rgba(14, 165, 233, 0.12);
   --glow-b: rgba(59, 130, 246, 0.14);
 
   color-scheme: light;
@@ -51,9 +52,10 @@
   --ink: #e6ebf2;
   --steel: #9aa8be;
   --line: #22314f;
-  --signal: #f0663d;
-  --signal-ink: #ff8a65;
-  --signal-soft: rgba(240, 102, 61, 0.14);
+  --signal: #38bdf8;
+  --signal-ink: #7dd3fc;
+  --signal-soft: rgba(56, 189, 248, 0.14);
+  --on-signal: #0b1324;
   --night: #070e1d;
   --deep: #070e1d;
   --header-bg: rgba(11, 19, 36, 0.82);
@@ -63,7 +65,7 @@
   --glass-border: rgba(255, 255, 255, 0.09);
   --glass-shadow: 0 1px 0 rgba(255, 255, 255, 0.07) inset, 0 10px 30px rgba(0, 0, 0, 0.18);
   --glass-shadow-hover: 0 1px 0 rgba(255, 255, 255, 0.1) inset, 0 18px 40px rgba(0, 0, 0, 0.28);
-  --glow-a: rgba(240, 102, 61, 0.12);
+  --glow-a: rgba(56, 189, 248, 0.12);
   --glow-b: rgba(70, 120, 255, 0.16);
   color-scheme: dark;
 }
@@ -76,9 +78,10 @@
     --ink: #e6ebf2;
     --steel: #9aa8be;
     --line: #22314f;
-    --signal: #f0663d;
-    --signal-ink: #ff8a65;
-    --signal-soft: rgba(240, 102, 61, 0.14);
+    --signal: #38bdf8;
+    --signal-ink: #7dd3fc;
+    --signal-soft: rgba(56, 189, 248, 0.14);
+    --on-signal: #0b1324;
     --night: #070e1d;
     --deep: #070e1d;
     --header-bg: rgba(11, 19, 36, 0.82);
@@ -88,7 +91,7 @@
     --glass-border: rgba(255, 255, 255, 0.09);
     --glass-shadow: 0 1px 0 rgba(255, 255, 255, 0.07) inset, 0 10px 30px rgba(0, 0, 0, 0.18);
     --glass-shadow-hover: 0 1px 0 rgba(255, 255, 255, 0.1) inset, 0 18px 40px rgba(0, 0, 0, 0.28);
-    --glow-a: rgba(240, 102, 61, 0.12);
+    --glow-a: rgba(56, 189, 248, 0.12);
     --glow-b: rgba(70, 120, 255, 0.16);
     color-scheme: dark;
   }
@@ -155,7 +158,7 @@ kbd {
 
 ::selection {
   background: var(--signal);
-  color: #fff;
+  color: var(--on-signal);
 }
 
 :focus-visible {
@@ -488,16 +491,16 @@ kbd {
   gap: 12px;
   margin-top: 32px;
 }
-/* "See my work" is the one orange call to action; the other two are quieter */
+/* "See my work" is the one accent-colour call to action; the other two are quieter */
 .hero-actions .btn-solid {
   background: var(--signal);
   background: color-mix(in srgb, var(--signal) 78%, #1a1a2e);
-  color: #fff;
+  color: var(--on-signal);
 }
 .hero-actions .btn-solid:hover {
   background: var(--signal);
   background: color-mix(in srgb, var(--signal) 88%, #1a1a2e);
-  color: #fff;
+  color: var(--on-signal);
 }
 .hero-actions .btn {
   justify-content: center;
@@ -650,7 +653,7 @@ kbd {
 }
 .hero-tags span {
   margin-inline: 0.45em;
-  color: var(--signal);
+  color: var(--signal-ink);
 }
 
 .stats {
@@ -931,7 +934,7 @@ details li + li {
   margin-top: 8px;
 }
 details li::marker {
-  color: var(--signal);
+  color: var(--signal-ink);
 }
 @keyframes reveal {
   from {
@@ -1097,7 +1100,7 @@ details li::marker {
 }
 .media.is-empty .media-empty i {
   font-size: 1.3rem;
-  color: var(--signal);
+  color: var(--signal-ink);
 }
 .space .media {
   border-color: var(--night-line);
@@ -1120,7 +1123,7 @@ details li::marker {
   font-weight: 800;
   font-size: clamp(3rem, 7vw, 5rem);
   line-height: 1;
-  color: var(--signal);
+  color: var(--signal-ink);
   letter-spacing: -0.04em;
 }
 .feat:not(.feat-main) .feat-year {
@@ -1176,7 +1179,7 @@ details li::marker {
   padding: 16px 18px;
   border: 1px solid var(--signal);
   border-radius: var(--radius-md);
-  background: rgba(228, 87, 46, 0.08);
+  background: rgba(14, 165, 233, 0.08);
   color: var(--night-ink);
 }
 .feat-list li.is-highlight::before {
@@ -1188,7 +1191,7 @@ details li::marker {
   padding: 2px 10px;
   border-radius: 999px;
   background: var(--signal);
-  color: #fff;
+  color: var(--on-signal);
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -1226,7 +1229,7 @@ details li::marker {
   text-underline-offset: 4px;
 }
 .feat-link:hover {
-  color: var(--signal);
+  color: var(--signal-ink);
 }
 .feat-link i {
   font-size: 0.8em;
@@ -1255,7 +1258,7 @@ details li::marker {
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--signal);
+  color: var(--signal-ink);
 }
 .track-head h3 {
   font-size: clamp(1.6rem, 3.2vw, 2.4rem);
@@ -1303,7 +1306,7 @@ details li::marker {
   font-size: 2.6rem;
   line-height: 1;
   letter-spacing: -0.04em;
-  color: var(--signal);
+  color: var(--signal-ink);
 }
 .place sup {
   font-size: 0.4em;
@@ -1405,7 +1408,7 @@ details li::marker {
   color: var(--steel);
 }
 .group-label i {
-  color: var(--signal);
+  color: var(--signal-ink);
 }
 .projects + .group-label {
   margin-top: 56px;
@@ -1436,7 +1439,7 @@ details li::marker {
 }
 .media-video i {
   font-size: 2.6rem;
-  color: var(--signal);
+  color: var(--signal-ink);
 }
 /* YouTube thumbnail behind the play button, dimmed so the label reads */
 .media-video img {
@@ -1683,7 +1686,7 @@ main:has(> .crumbs-band) {
   color: var(--night-steel);
 }
 .project-feature .project-link:hover {
-  color: var(--signal);
+  color: var(--signal-ink);
 }
 .project-badge {
   display: inline-flex;
@@ -1934,8 +1937,8 @@ main:has(> .crumbs-band) {
 .t-play { --tile-bg: #3f7d5c; }
 .t-graphite { --tile-bg: #2b3138; }
 .t-linkedin { --tile-bg: #2a5c90; }
-.t-orange { --tile-bg: #e4572e; }
-.t-orange-dark { --tile-bg: #b93d18; }
+.t-sky { --tile-bg: #0ea5e9; }
+.t-sky-dark { --tile-bg: #0369a1; }
 .t-night {
   border-color: #2a3a5c;
 }
@@ -1989,7 +1992,7 @@ main:has(> .crumbs-band) {
 }
 .rail-list a[aria-current] {
   background: var(--signal);
-  color: #fff;
+  color: var(--on-signal);
 }
 /* Way back to the tiles: set apart at the top */
 .rail-home {
@@ -2048,7 +2051,7 @@ main:has(> .crumbs-band) {
 }
 
 /* Below 1180px the margin is too thin for the column, so it becomes a thin
-   bar in the edge gutter: one segment per section, Overview in orange and
+   bar in the edge gutter: one segment per section, Overview in the accent colour and
    your section in white. Hover or tap it to expand into names. */
 @media (max-width: 1179px) {
   .section-rail {
@@ -2149,7 +2152,7 @@ main:has(> .crumbs-band) {
     width: auto;
     border-radius: 0;
     background: var(--signal);
-    color: #fff;
+    color: var(--on-signal);
   }
   .section-rail.is-open .rail-list .rail-home a .rail-label {
     font-weight: 700;
@@ -2277,7 +2280,7 @@ main:has(> .crumbs-band) {
   color: var(--night-steel);
 }
 .crumbs-band.is-dark .crumbs a {
-  color: var(--signal);
+  color: var(--signal-ink);
 }
 .crumbs-band + .section,
 .crumbs-band + .space,
@@ -2338,7 +2341,7 @@ main:has(> .crumbs-band) {
 .pager-home:hover {
   border-color: transparent;
   background: var(--signal);
-  color: #fff;
+  color: var(--on-signal);
 }
 @media (max-width: 420px) {
   .pager {
@@ -2486,7 +2489,7 @@ button.tag.is-active {
 }
 .empty-state i {
   font-size: 1.6rem;
-  color: var(--signal);
+  color: var(--signal-ink);
 }
 .empty-state strong {
   color: var(--ink);
@@ -2592,7 +2595,7 @@ button.tag.is-active {
   margin-top: 0.4em;
 }
 .prose li::marker {
-  color: var(--signal);
+  color: var(--signal-ink);
 }
 .prose blockquote {
   border-left: 3px solid var(--signal);
@@ -2670,7 +2673,7 @@ button.tag.is-active {
   color: #fff;
 }
 .highlight .c, .highlight .c1, .highlight .cm, .highlight .cs, .highlight .cd { color: #7d8ba3; font-style: italic; }
-.highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt, .highlight .kc { color: #ff8a65; }
+.highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt, .highlight .kc { color: #7dd3fc; }
 .highlight .s, .highlight .s1, .highlight .s2, .highlight .sb, .highlight .sc, .highlight .sh, .highlight .sx, .highlight .se { color: #9be3b5; }
 .highlight .m, .highlight .mi, .highlight .mf, .highlight .mh, .highlight .il { color: #f7c873; }
 .highlight .nf, .highlight .fm { color: #8ec5ff; }
@@ -2849,7 +2852,7 @@ button.tag.is-active {
 }
 .contact-list i {
   width: 20px;
-  color: var(--signal);
+  color: var(--signal-ink);
   text-align: center;
 }
 .contact-list a {
@@ -2929,14 +2932,14 @@ button.tag.is-active {
 .contact-form textarea:focus {
   outline: none;
   border-color: var(--signal);
-  box-shadow: 0 0 0 3px rgba(228, 87, 46, 0.3);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.3);
 }
 .contact-form [aria-invalid="true"] {
-  border-color: #ff8a65;
+  border-color: #7dd3fc;
 }
 .contact-form .btn-solid {
   background: var(--signal);
-  color: #fff;
+  color: var(--on-signal);
   justify-self: start;
 }
 .contact-form .btn-solid:hover {
@@ -2999,7 +3002,7 @@ button.tag.is-active {
 .lost-code {
   font: 800 clamp(5rem, 18vw, 10rem)/1 var(--display);
   letter-spacing: -0.05em;
-  color: var(--signal);
+  color: var(--signal-ink);
 }
 .lost h1 {
   font-size: clamp(2rem, 5vw, 3rem);
@@ -3691,7 +3694,7 @@ button.tag.is-active {
 /* Play in the header: a small gamepad so it's easy to spot */
 .nav-links .nav-play i {
   margin-right: 4px;
-  color: var(--signal);
+  color: var(--signal-ink);
 }
 
 /* Without Skills: on the 6 x 6 desktop grid Notes is a normal 2 x 2 tile and
@@ -3755,7 +3758,7 @@ a,
 button,
 summary,
 .tile {
-  -webkit-tap-highlight-color: rgba(228, 87, 46, 0.15);
+  -webkit-tap-highlight-color: rgba(14, 165, 233, 0.15);
 }
 /* Touch screens have no hover: don't leave a tapped card lifted */
 @media (hover: none) {

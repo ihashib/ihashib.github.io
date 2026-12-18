@@ -28,7 +28,7 @@
     edge: "rgba(150, 175, 230, 0.35)",
     text: "#e9edf3",
     dim: "#9aa8be",
-    signal: "#f0663d",
+    signal: "#38bdf8",
     ok: "#4ade80",
     blue: "#5b8cff",
   };
@@ -310,7 +310,7 @@
         ctx.beginPath();
         ctx.arc(0, 0, 44, 0, Math.PI * 2);
         ctx.setLineDash([6, 8]);
-        ctx.strokeStyle = "rgba(240, 102, 61, 0.6)";
+        ctx.strokeStyle = "rgba(56, 189, 248, 0.6)";
         ctx.lineWidth = 2;
         ctx.stroke();
         ctx.setLineDash([]);
