@@ -1,0 +1,59 @@
+---
+layout: default
+title: pahara
+description: "pahara: a security monitor for a single Linux machine. Live watch, nightly audit, email alerts and automatic response on root-level intrusion signs."
+---
+<div class="crumbs-band">
+  <nav class="crumbs wrap" aria-label="Breadcrumb">
+    <a href="{{ '/projects/' | relative_url }}"><i class="fas fa-arrow-left" aria-hidden="true"></i> Software</a>
+    <span aria-hidden="true">/</span>
+    <span aria-current="page">pahara</span>
+  </nav>
+</div>
+
+<section class="section wrap" id="pahara" aria-labelledby="pahara-title">
+  <div class="projects">
+    <article class="project">
+      <div class="card-body">
+        <div class="project-top">
+          <h1 id="pahara-title">pahara</h1>
+          <span class="project-year">beta</span>
+        </div>
+        <p>
+          pahara (পাহারা, "keeping watch") is a security monitor for a single Linux machine:
+          a VPS, a home server or a laptop. One binary, no central server, no dashboard.
+        </p>
+        <ul>
+          <li>Live watch: logins, accounts and SSH keys, sudo, firewall and port changes, kernel
+            modules, USB storage, attack tools, and decoy files planted as traps.</li>
+          <li>Nightly audit: missing security updates, rootkit signs, a hardening score with fixes.</li>
+          <li>Email alerts in plain language, grouped and marked by severity.</li>
+          <li>Automatic response only on signs that need root to cause: network isolation that
+            keeps your own SSH and Tailscale access, evidence collection, an immediate email.</li>
+          <li>Split into three sandboxed processes; the part that reads untrusted input runs
+            unprivileged under Landlock and seccomp. No shell calls, no listening port.</li>
+        </ul>
+        <ul class="stack" aria-label="Stack">
+          <li>Rust</li><li>auditd</li><li>nftables</li><li>systemd</li><li>Landlock</li><li>seccomp</li>
+        </ul>
+        <p>
+          Status: in beta on my own machines. Source and signed releases will be published on
+          GitHub with the first release.
+        </p>
+      </div>
+    </article>
+
+    <article class="project" id="release-key">
+      <div class="card-body">
+        <div class="project-top">
+          <h3>Release signing key</h3>
+        </div>
+        <p>
+          Releases are signed with an SSH key held on a hardware token. Check the fingerprint
+          here matches the one in the repository's SECURITY.md before trusting a release.
+        </p>
+        <p><code>SHA256:&lt;published with the first release&gt;</code></p>
+      </div>
+    </article>
+  </div>
+</section>
